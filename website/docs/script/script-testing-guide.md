@@ -297,7 +297,7 @@ Some Script bugs stem from CKB's transaction and execution model rather than fro
 - **Truncated comparisons.** If a Script compares a truncated Lock Script hash against a full one, the comparison never matches, so a guard meant to block a specific lock admits every lock.
 - **Unchecked capacity.** If anyone may spend a Cell and the Script checks only its data, whoever spends it can take its capacity.
 
-[CKB Script Pitfalls](https://github.com/LusoCryptoLabs/ckb-script-pitfalls) collects such cases found in real Scripts. Each comes with the transaction that exploits it and a test in which that transaction is accepted by the original Script and refused by the fixed version.
+[CKB Script Pitfalls](https://github.com/LusoCryptoLabs/ckb-script-pitfalls) is a community-built catalogue of CKB Script testing examples. It is maintained by LusoCryptoLabs. Each case comes with the transaction that exploits it and a test in which that transaction is accepted by the original Script and refused by the fixed version.
 
 ## Final Remarks
 
