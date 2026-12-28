@@ -115,4 +115,4 @@ Rather than depending on future governance actions to introduce new cryptography
 | **Cryptography**    | Hardcoded in protocol    | Pluggable via Scripts        |
 | **Upgrade Path**    | Network-wide hard fork   | Permissionless migration     |
 | **PQC Feasibility** | Low (Block space limits) | High (Flexible Witness data) |
-| **Status**          | Research / Theoretical   | **Live on Mainnet**          |
+| **Status**          | Varies: opt-in on mainnet for some, research for many ([dated list](https://balance0014.github.io/post-quantum-blockchains/)) | **Live on Mainnet**          |
